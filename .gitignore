@@ -1,0 +1,34 @@
+# Everything made from the game, and the downloaded sources
+work/
+exefs/
+romfs/
+targets/
+generated/
+gen_eh/
+
+# Game files, saves and keys
+*.nsp
+*.xci
+*.nsz
+*.xcz
+*.nup
+*.nca
+*.nso
+*.npdm
+*.tik
+*.cert
+*.keys
+
+# Binaries and archives
+*.o
+*.elf
+*.prx
+eboot.bin
+image.bin
+*.ffpkg
+*.exfat
+
+# Personal artwork, local tools and settings
+title-local/
+__pycache__/
+.DS_Store
